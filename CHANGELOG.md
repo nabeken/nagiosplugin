@@ -1,5 +1,15 @@
 # Changelog
 
+## [2.0.4](https://github.com/nabeken/nagiosplugin/compare/v2.0.3...v2.0.4) (2026-12-16)
+
+
+### Bug Fixes
+
+* **deps:** update dependency golang to v1.27.5 ([#90](https://github.com/nabeken/nagiosplugin/issues/90)) ([b4284e4](https://github.com/nabeken/nagiosplugin/commit/b4284e46cf51af6e2b5c95a911c5ec16ebcff646))
+* **deps:** update github-actions ([#89](https://github.com/nabeken/nagiosplugin/issues/89)) ([b52f041](https://github.com/nabeken/nagiosplugin/commit/b52f0414f0724fcd34e44ea05a86fe5d373c3e00))
+* **deps:** update googleapis/release-please-action digest to 551209b ([#91](https://github.com/nabeken/nagiosplugin/issues/91)) ([8e42db0](https://github.com/nabeken/nagiosplugin/commit/8e42db0f55e0684828147b6e68b51693292f6886))
+* **deps:** update module github.com/nabeken/nagiosplugin/v2 to v2.0.3 ([#87](https://github.com/nabeken/nagiosplugin/issues/87)) ([af8b61b](https://github.com/nabeken/nagiosplugin/commit/af8b61b4f52da532bcfb3d71ef714a6cd2e495c7))
+
 ## [2.0.3](https://github.com/nabeken/nagiosplugin/compare/v2.0.2...v2.0.3) (2026-11-18)
 
 
